@@ -1,3 +1,5 @@
+![goal!](https://github.com/jecuendet/foot4fun/raw/master/foot-gaston.png)
+
 # foot4fun c'est quoi?
 C'est pour les papa qui veulent jouer au foot avec leurs enfants (garçons ou filles)
 Ca permet d'éviter de les inscrire dans un club
