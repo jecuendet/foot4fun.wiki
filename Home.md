@@ -10,11 +10,14 @@ Tous les papa qui veulent.
 ## Limite d'âge
 
 _Pour les papas:_
+
 Pas de limite d'âge! 
 
 _Pour les enfants:_
-Age minimum: 5-6 ans
-Age maximum: 10-12 ans
+
+- Age minimum: 5-6 ans
+- Age maximum: 10-12 ans
+
 
 
 # C'est quand?
