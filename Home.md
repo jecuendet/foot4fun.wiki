@@ -5,7 +5,17 @@ C'est pour les papa qui veulent jouer au foot avec leurs enfants (garçons ou fi
 Ca permet d'éviter de les inscrire dans un club
 
 # C'est pour qui?
-Tous les papa qui veulent. Pas de limite d'âge!
+Tous les papa qui veulent. 
+
+## Limite d'âge
+
+_Pour les papas:_
+Pas de limite d'âge! 
+
+_Pour les enfants:_
+Age minimum: 5-6 ans
+Age maximum: 10-12 ans
+
 
 # C'est quand?
 Un mercredi sur 2 à 17h30
