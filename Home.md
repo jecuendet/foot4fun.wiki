@@ -25,7 +25,7 @@ Un mercredi sur 2 à 17h30
 Durée : 1h
 
 # Les prochaines dates
-- Mercredi 11 mars à 17h30
+- Mercredi 11 mars à 17h30 : https://doodle.com/poll/m4rzthk9rrf9t76n
 - Mercredi 25 mars à 17h30
 - Mercredi 8 avril à 17h30
 - Mercredi 22 avril à 17h30
