@@ -1,6 +1,8 @@
-Jean-Eric
-Xavier
-Alex B
-Etienne V
-Lionel R
-Johann D
+* Jean-Eric
+* Xavier
+* Alex B
+* Etienne V
+* Lionel R
+* Johann D
+* Joffrey
+* Cyrille
