@@ -26,11 +26,14 @@ Durée : 1h
 
 # Les prochaines dates
 - Mercredi 11 mars à 17h30 : https://doodle.com/poll/m4rzthk9rrf9t76n
-- Mercredi 25 mars à 17h30
-- Mercredi 8 avril à 17h30
-- Mercredi 22 avril à 17h30
 - Mercredi 6 mai à 17h30
+- Mercredi 13 mai à 17h30
 - Mercredi 20 mai à 17h30
+- Mercredi 27 mai à 17h30
+- Mercredi 3 juin à 17h30
+- Mercredi 10 juin à 17h30
+- Mercredi 17 juin à 17h30
+- Mercredi 24 juin à 17h30
 
 # C'est où?
 Au terrain de foot de Bremblens
